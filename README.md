@@ -75,6 +75,7 @@ python analyze.py runs/neb
 
 Pass a run directory directly or give `--out DIRECTORY` to choose the analysis destination. For SAGA, `generations.csv` and `fitness.png` track the search leader. `finalists.csv` and `adsorption.png` show rechecked adsorption energies, their uncertainty and the target windows. For NEB, `barriers.csv` summarizes the result for each slab and step. `profiles.csv` and `profiles.png` show image energies relative to their initial state. Endpoint-only searches produce a table and plot of eligible pairs. Each analysis writes a figure guide with the aggregation details. Inspect the band geometries before assigning an energy maximum to a particular bond change.
 
+```runs.zip``` contains the full demo run
 
 # References
 
