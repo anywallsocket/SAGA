@@ -94,3 +94,5 @@ Pass a run directory directly or give `--out DIRECTORY` to choose the analysis d
 [4] A. H. Motagamwala; J. A. Dumesic. Microkinetic modeling: A tool for rational catalyst design. Chemical Reviews 121, 1049–1076 (2021).
 
 [5] J. K. Honkala; A. Hellman; I. N. Remediakis; Á. Logadóttir; A. Carlsson; S. Dahl; C. H. Christensen; J. K. Nørskov. Ammonia synthesis from first-principles calculations. Science 307, 555–558 (2005).
+
+*all code written by anywallsocket*
