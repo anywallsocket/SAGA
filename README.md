@@ -77,6 +77,8 @@ Pass a run directory directly or give `--out DIRECTORY` to choose the analysis d
 
 ```runs.zip``` contains the full demo run
 
+![Demo Outputs](demo.png)
+
 # References
 
 [1] I. Batatia; D. P. Kovács; G. N. C. Simm; C. Ortner; G. Csányi. MACE: Higher order equivariant message passing neural networks for fast and accurate force fields. Advances in Neural Information Processing Systems 35, 11423–11436 (2022).
